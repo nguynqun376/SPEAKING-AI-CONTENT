@@ -1,0 +1,6 @@
+{
+  "name": "Speak Content AI",
+  "description": "Trình tạo kịch bản video marketing dựa trên mô hình giao tiếp SPEAKING của Dell Hymes và mô hình ngôn ngữ lớn Gemini 3.5-flash, lưu trữ đồng bộ lịch sử trên Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
